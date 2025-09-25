@@ -28,3 +28,27 @@ WP Bootstrap Navwalker by Edward McIntyre & William Patton: https://github.com/t
 Do not modify the parent Understrap theme. Instead, download a copy of the Understrap Child starter theme and do all your development within the child theme.
 Full developer documentation: https://docs.understrap.com
 */
+/* Make header menu horizontal like a train */
+.custom-menu .menu {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* space between menu items */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.custom-menu .menu li {
+    display: flex;
+    align-items: center;
+}
+
+.custom-menu .menu li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+.custom-menu .menu li a:hover {
+    text-decoration: underline;
+}
